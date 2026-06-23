@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — BallisticEdge Pro</title>
+    <meta name="description" content="BallisticEdge Pro Privacy Policy — how we collect, use, and protect your data.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+    <div class="container">
+        <a href="index.html" class="brand">⚡ BallisticEdge</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="terms.html">Terms</a>
+            <a href="support.html">Support</a>
+        </nav>
+    </div>
+</nav>
+
+<header>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="tagline">BallisticEdge Pro</p>
+    </div>
+</header>
+
+<main>
+    <div class="container legal">
+
+        <div class="legal-meta">
+            <strong>Last updated:</strong> May 3, 2026 &nbsp;|&nbsp;
+            <strong>Effective:</strong> May 3, 2026 &nbsp;|&nbsp;
+            <strong>App version:</strong> 1.0 and later
+        </div>
+
+        <section>
+
+            <p>BallisticEdge Pro ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and protect information when you use our iOS application.</p>
+
+            <p>By using BallisticEdge Pro, you agree to the collection and use of information as described in this policy.</p>
+
+            <h2>1. Information We Collect</h2>
+
+            <h3>1.1 Information You Provide Directly</h3>
+            <ul>
+                <li><strong>Weapon &amp; Equipment Data:</strong> Manufacturer, model, caliber, barrel length, twist rate, scope specifications you enter into the app</li>
+                <li><strong>Ammunition Data:</strong> Bullet weight, ballistic coefficient, muzzle velocity, drag model</li>
+                <li><strong>Shooting Sessions:</strong> Date, time, distance, shot count, group size, accuracy scores, personal notes</li>
+                <li><strong>Photos:</strong> Target images you upload for AI analysis, weapon photos, license documentation photos — all encrypted at rest</li>
+                <li><strong>Environmental Data:</strong> Temperature, barometric pressure, altitude, humidity, wind speed and direction (entered manually or from device sensors)</li>
+                <li><strong>License Information:</strong> Firearm license expiry dates for reminder notifications (stored locally, encrypted)</li>
+            </ul>
+
+            <h3>1.2 Automatically Collected Information</h3>
+            <ul>
+                <li><strong>Location Data:</strong> GPS coordinates are used only when you activate weather auto-fetch or the range map. Location is sent to the Open-Meteo weather API to retrieve local conditions. Location data is not stored by us.</li>
+                <li><strong>Device Information:</strong> iOS version, device model, app version — used for crash reporting and compatibility</li>
+                <li><strong>Crash Reports:</strong> Anonymized crash diagnostics provided by Apple via Xcode Organizer</li>
+            </ul>
+
+            <h3>1.3 Information We Do NOT Collect</h3>
+            <ul>
+                <li>Name, email address, or account credentials (no account required)</li>
+                <li>Financial information (payments handled entirely by Apple)</li>
+                <li>Contact lists, messages, or calendar data</li>
+                <li>Persistent device identifiers for advertising</li>
+                <li>Shooting range location history</li>
+            </ul>
+
+            <h2>2. How We Use Your Information</h2>
+
+            <p>We use information solely to provide and improve app functionality:</p>
+            <ul>
+                <li>Computing ballistic trajectories, holdovers, and firing solutions</li>
+                <li>AI-powered target image analysis and coaching recommendations</li>
+                <li>Generating shooting progress reports and performance insights</li>
+                <li>Displaying local weather conditions for accurate calculations</li>
+                <li>Finding nearby shooting ranges on the map</li>
+                <li>Syncing your data across your personal devices via iCloud (if enabled)</li>
+                <li>Sending local push notifications for license reminders (if permitted)</li>
+                <li>Diagnosing crashes and improving app stability</li>
+            </ul>
+
+            <p><strong>We do not use your data for advertising, user profiling, or any commercial purpose beyond providing the app service.</strong></p>
+
+            <h2>3. Data Storage and Security</h2>
+
+            <h3>3.1 On-Device Storage</h3>
+            <p>All weapon profiles, ammunition data, shooting sessions, notes, and photos are stored locally on your device using Apple SwiftData. Sensitive content (photos, notes, license data) is encrypted with AES-256-GCM encryption. Encryption keys are stored exclusively in the iOS Keychain with <code>kSecAttrAccessibleWhenUnlockedThisDeviceOnly</code> access control, meaning keys never leave your device and are not accessible to us.</p>
+
+            <h3>3.2 iCloud Sync (Optional)</h3>
+            <p>If you enable iCloud sync, your encrypted data is backed up to your personal iCloud account via Apple CloudKit. The encryption keys are not included in the iCloud backup — they remain in your device's Keychain. We have no access to your iCloud data.</p>
+
+            <h3>3.3 Third-Party Services</h3>
+            <p>We use the following third-party services in limited, specific contexts:</p>
+            <ul>
+                <li><strong>Supabase (United States):</strong> Hosts the industry news feed and processes AI coaching requests (wind analysis, load recommendations, progress reports). No personally identifiable information is transmitted — only anonymized session statistics and images are sent. Supabase does not retain your images after processing.</li>
+                <li><strong>Google Gemini AI:</strong> Target images are sent to Google's Gemini API for bullet hole detection and pattern analysis. Images are processed in real-time and are not stored by Google for training purposes. Governed by Google's AI Terms of Service and Data Processing Addendum.</li>
+                <li><strong>Open-Meteo (European Union):</strong> GPS coordinates are sent to fetch local weather conditions when you use auto-weather. Open-Meteo is an open-source weather service. No personal data is retained per their privacy policy.</li>
+                <li><strong>Apple StoreKit:</strong> In-app purchases are processed entirely by Apple. We receive only transaction confirmation, not payment details.</li>
+            </ul>
+
+            <h2>4. Data Sharing</h2>
+
+            <p><strong>We do not sell, rent, trade, or share your personal data with any third parties for their own purposes.</strong></p>
+
+            <p>The only data transmitted externally is:</p>
+            <ul>
+                <li>Target images sent to our AI service for analysis (processed, not stored)</li>
+                <li>GPS coordinates sent to Open-Meteo for weather only (not stored)</li>
+                <li>Anonymized crash reports sent to Apple via standard iOS crash reporting</li>
+                <li>Push notification tokens sent to Apple APNs (for session reminders, if you opt in)</li>
+            </ul>
+
+            <p>We may disclose information if required by law, court order, or to protect the rights and safety of our users, subject to applicable legal process.</p>
+
+            <h2>5. Your Rights and Controls</h2>
+
+            <h3>5.1 In-App Controls</h3>
+            <ul>
+                <li><strong>View all your data</strong> within the app at any time</li>
+                <li><strong>Delete</strong> individual weapons, sessions, photos, or all data via Settings → Data Management</li>
+                <li><strong>Export</strong> your data as PDF or CSV (Pro feature)</li>
+                <li><strong>Disable location access</strong> via iOS Settings → BallisticEdge Pro → Location: Never</li>
+                <li><strong>Disable notifications</strong> via iOS Settings → BallisticEdge Pro → Notifications</li>
+                <li><strong>Disable AI training consent</strong> via Settings → Privacy → AI Data in app</li>
+            </ul>
+
+            <h3>5.2 GDPR Rights (EU/EEA/UK Users)</h3>
+            <p>If you are located in the European Union, EEA, or United Kingdom, you have the following rights under the General Data Protection Regulation (GDPR):</p>
+            <ul>
+                <li><strong>Right to Access:</strong> Request a copy of your personal data</li>
+                <li><strong>Right to Rectification:</strong> Correct inaccurate personal data</li>
+                <li><strong>Right to Erasure:</strong> Request deletion of your personal data ("right to be forgotten")</li>
+                <li><strong>Right to Data Portability:</strong> Receive your data in a structured, machine-readable format</li>
+                <li><strong>Right to Restrict Processing:</strong> Limit how we process your data</li>
+                <li><strong>Right to Object:</strong> Object to processing based on legitimate interests</li>
+                <li><strong>Right to Withdraw Consent:</strong> Where processing is based on consent, withdraw it at any time</li>
+            </ul>
+            <p>To exercise these rights, contact us at <a href="mailto:support@ballisticedge.app">support@ballisticedge.app</a>. We will respond within 30 days.</p>
+
+            <h3>5.3 CCPA Rights (California Residents)</h3>
+            <p>California residents have the following rights under the California Consumer Privacy Act (CCPA):</p>
+            <ul>
+                <li><strong>Right to Know:</strong> Know what personal information is collected, used, or disclosed</li>
+                <li><strong>Right to Delete:</strong> Request deletion of personal information we hold</li>
+                <li><strong>Right to Opt-Out of Sale:</strong> We do not sell personal information. No opt-out is necessary.</li>
+                <li><strong>Right to Non-Discrimination:</strong> We will not discriminate against you for exercising your privacy rights</li>
+            </ul>
+
+            <h2>6. Children's Privacy</h2>
+
+            <p>BallisticEdge Pro is rated 17+ on the App Store and is not intended for children under the age of 17. We do not knowingly collect personal information from children under 17. If you believe a child under 17 has provided personal information through our app, contact us at <a href="mailto:support@ballisticedge.app">support@ballisticedge.app</a> and we will promptly delete it.</p>
+
+            <h2>7. Data Retention</h2>
+
+            <ul>
+                <li>All app data is retained on your device as long as you use the app</li>
+                <li>Deleting the app from your device removes all locally stored data</li>
+                <li>iCloud data persists until you delete it from iOS Settings → [Your Name] → iCloud → Manage Storage</li>
+                <li>AI analysis images: not retained after processing (real-time only)</li>
+                <li>News read history: stored locally, auto-cleared after 90 days</li>
+                <li>Push notification tokens: retained until you disable notifications or uninstall the app</li>
+            </ul>
+
+            <h2>8. International Data Transfers</h2>
+
+            <p>Your data may be processed on servers located in the United States (Supabase infrastructure) and the European Union (Open-Meteo). These transfers are protected by:</p>
+            <ul>
+                <li>End-to-end encryption during transmission (TLS 1.3)</li>
+                <li>AES-256 encryption of sensitive data at rest</li>
+                <li>Standard Contractual Clauses (SCCs) where applicable under GDPR</li>
+            </ul>
+
+            <h2>9. Security</h2>
+
+            <p>We implement the following security measures:</p>
+            <ul>
+                <li>AES-256-GCM encryption for all sensitive stored data</li>
+                <li>Encryption keys stored in iOS Keychain (hardware-secured where available)</li>
+                <li>All network communications over HTTPS/TLS</li>
+                <li>API keys obfuscated in app binary</li>
+                <li>Biometric authentication (Face ID / Touch ID) available for app access</li>
+                <li>No plaintext sensitive data in application logs</li>
+            </ul>
+
+            <p>No method of electronic storage or transmission is 100% secure. While we use commercially reasonable security measures, we cannot guarantee absolute security.</p>
+
+            <h2>10. Changes to This Policy</h2>
+
+            <p>We may update this Privacy Policy from time to time. We will notify you of material changes via an in-app notice. The "Last updated" date at the top reflects the most recent revision. Continued use of the app after changes are posted constitutes acceptance of the updated policy.</p>
+
+            <h2>11. Contact Us</h2>
+
+            <p>For privacy questions, data requests, or to exercise your rights:</p>
+            <ul>
+                <li><strong>Privacy Email:</strong> <a href="mailto:support@ballisticedge.app">support@ballisticedge.app</a></li>
+                <li><strong>Support:</strong> <a href="support.html">ballisticedge.com/support</a></li>
+                <li><strong>Response time:</strong> Within 30 days for all privacy requests</li>
+            </ul>
+
+        </section>
+    </div><!-- /legal -->
+</main>
+
+<footer>
+    <div class="container">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="support.html">Support</a>
+        </nav>
+        <p>&copy; 2026 BallisticEdge Pro. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
