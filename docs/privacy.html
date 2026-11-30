@@ -31,8 +31,8 @@
     <div class="container legal">
 
         <div class="legal-meta">
-            <strong>Last updated:</strong> May 3, 2026 &nbsp;|&nbsp;
-            <strong>Effective:</strong> May 3, 2026 &nbsp;|&nbsp;
+            <strong>Last updated:</strong> November 30, 2026 &nbsp;|&nbsp;
+            <strong>Effective:</strong> November 30, 2026 &nbsp;|&nbsp;
             <strong>App version:</strong> 1.0 and later
         </div>
 
@@ -79,7 +79,6 @@
                 <li>Generating shooting progress reports and performance insights</li>
                 <li>Displaying local weather conditions for accurate calculations</li>
                 <li>Finding nearby shooting ranges on the map</li>
-                <li>Syncing your data across your personal devices via iCloud (if enabled)</li>
                 <li>Sending local push notifications for license reminders (if permitted)</li>
                 <li>Diagnosing crashes and improving app stability</li>
             </ul>
@@ -91,14 +90,14 @@
             <h3>3.1 On-Device Storage</h3>
             <p>All weapon profiles, ammunition data, shooting sessions, notes, and photos are stored locally on your device using Apple SwiftData. Sensitive content (photos, notes, license data) is encrypted with AES-256-GCM encryption. Encryption keys are stored exclusively in the iOS Keychain with <code>kSecAttrAccessibleWhenUnlockedThisDeviceOnly</code> access control, meaning keys never leave your device and are not accessible to us.</p>
 
-            <h3>3.2 iCloud Sync (Optional)</h3>
-            <p>If you enable iCloud sync, your encrypted data is backed up to your personal iCloud account via Apple CloudKit. The encryption keys are not included in the iCloud backup — they remain in your device's Keychain. We have no access to your iCloud data.</p>
+            <h3>3.2 Manual Profile Export</h3>
+            <p>iCloud sync is unavailable in the current app. You can export weapon and ammunition profiles as JSON and choose where to save or share the file. Exported files are outside the app’s protected storage; store them securely and share them only with intended recipients.</p>
 
             <h3>3.3 Third-Party Services</h3>
             <p>We use the following third-party services in limited, specific contexts:</p>
             <ul>
-                <li><strong>Supabase (United States):</strong> Hosts the industry news feed and processes AI coaching requests (wind analysis, load recommendations, progress reports). No personally identifiable information is transmitted — only anonymized session statistics and images are sent. Supabase does not retain your images after processing.</li>
-                <li><strong>Google Gemini AI:</strong> Target images are sent to Google's Gemini API for bullet hole detection and pattern analysis. Images are processed in real-time and are not stored by Google for training purposes. Governed by Google's AI Terms of Service and Data Processing Addendum.</li>
+                <li><strong>Supabase:</strong> Provides industry news and reference database downloads. BYOK AI requests are not routed through Supabase.</li>
+                <li><strong>Your selected AI provider:</strong> When you use AI features, the prompt and relevant image or session content are sent directly to the provider you select using your own API key. Keys are stored in the device Keychain. The provider’s terms, data retention settings and charges apply. We do not promise that a provider will delete or exclude content from training.</li>
                 <li><strong>Open-Meteo (European Union):</strong> GPS coordinates are sent to fetch local weather conditions when you use auto-weather. Open-Meteo is an open-source weather service. No personal data is retained per their privacy policy.</li>
                 <li><strong>Apple StoreKit:</strong> In-app purchases are processed entirely by Apple. We receive only transaction confirmation, not payment details.</li>
             </ul>
@@ -109,7 +108,7 @@
 
             <p>The only data transmitted externally is:</p>
             <ul>
-                <li>Target images sent to our AI service for analysis (processed, not stored)</li>
+                <li>Prompts and relevant images or session content sent directly to your selected AI provider when you use AI features</li>
                 <li>GPS coordinates sent to Open-Meteo for weather only (not stored)</li>
                 <li>Anonymized crash reports sent to Apple via standard iOS crash reporting</li>
                 <li>Push notification tokens sent to Apple APNs (for session reminders, if you opt in)</li>
@@ -160,8 +159,7 @@
             <ul>
                 <li>All app data is retained on your device as long as you use the app</li>
                 <li>Deleting the app from your device removes all locally stored data</li>
-                <li>iCloud data persists until you delete it from iOS Settings → [Your Name] → iCloud → Manage Storage</li>
-                <li>AI analysis images: not retained after processing (real-time only)</li>
+                <li>AI request content: retention by your selected provider depends on its policies and your account settings</li>
                 <li>News read history: stored locally, auto-cleared after 90 days</li>
                 <li>Push notification tokens: retained until you disable notifications or uninstall the app</li>
             </ul>
@@ -198,7 +196,7 @@
             <p>For privacy questions, data requests, or to exercise your rights:</p>
             <ul>
                 <li><strong>Privacy Email:</strong> <a href="mailto:support@ballisticedge.app">support@ballisticedge.app</a></li>
-                <li><strong>Support:</strong> <a href="support.html">ballisticedge.com/support</a></li>
+                <li><strong>Support:</strong> <a href="support.html">ballisticedge.app/support</a></li>
                 <li><strong>Response time:</strong> Within 30 days for all privacy requests</li>
             </ul>
 
