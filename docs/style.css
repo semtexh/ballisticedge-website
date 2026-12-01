@@ -322,7 +322,7 @@ section h3 {
 }
 
 .tier.featured::before {
-    content: "MOST POPULAR";
+    content: "7-DAY FREE TRIAL";
     position: absolute;
     top: -12px;
     left: 50%;
@@ -359,9 +359,28 @@ section h3 {
 }
 
 .tier-sub {
-    color: var(--text-tertiary);
-    font-size: 0.8rem;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
     margin-bottom: 24px;
+}
+
+.trial-note {
+    color: var(--accent);
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.pricing-notes {
+    margin: 28px 0;
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.pricing-notes p + p {
+    margin-top: 12px;
 }
 
 .tier ul {
