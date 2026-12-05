@@ -23,6 +23,11 @@
     <meta name="twitter:image:alt" content="BallisticEdge BE logo on a red and black target">
     <link rel="stylesheet" href="style.css">
     <link rel="canonical" href="https://ballisticedge.app/">
+    <script>
+        if (window.location.pathname === '/index.html') {
+            window.location.replace('/' + window.location.search + window.location.hash);
+        }
+    </script>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
