@@ -212,7 +212,7 @@ header .subtitle {
     font-size: 1rem;
     border: 1.5px solid var(--accent);
     transition: all 0.2s;
-    margin-left: 12px;
+    margin-inline-start: 12px;
 }
 
 .btn-secondary:hover {
@@ -618,7 +618,7 @@ footer p {
     }
 
     .btn-secondary {
-        margin-left: 0;
+        margin-inline-start: 0;
         margin-top: 12px;
     }
 
