@@ -162,6 +162,10 @@ header .subtitle {
     margin: 0 auto 36px;
 }
 
+.hero .hero-after-download {
+    margin-top: 16px;
+}
+
 .hero-badges {
     display: flex;
     gap: 12px;
@@ -635,6 +639,34 @@ footer p {
 @media (max-width: 480px) {
     .container {
         padding: 0 16px;
+    }
+
+    .download-page > header {
+        padding: 24px 0;
+    }
+
+    .download-page .hero {
+        padding: 24px 0 32px;
+    }
+
+    .download-page .hero h2 {
+        font-size: 1.65rem;
+        margin-bottom: 12px;
+    }
+
+    .download-page .hero p {
+        font-size: 1rem;
+        margin-bottom: 16px;
+    }
+
+    .download-page .hero .btn-primary {
+        padding-inline: 16px;
+    }
+
+    .download-page .site-nav .btn-nav {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
     }
 
     .feature-grid,
