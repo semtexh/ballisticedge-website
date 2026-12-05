@@ -8,10 +8,22 @@
     <meta name="description" content="Watch a short preview of BallisticEdge Pro for iPhone or open its App Store page.">
     <link rel="canonical" href="https://ballisticedge.app/preview.html">
     <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "BallisticEdge Pro iPhone preview",
+        "description": "A 14-second preview of the BallisticEdge Pro iPhone app.",
+        "thumbnailUrl": "https://ballisticedge.app/images/ballisticedge-iphone-preview.jpg",
+        "uploadDate": "2026-11-30",
+        "duration": "PT14S",
+        "contentUrl": "https://ballisticedge.app/media/ballisticedge-iphone-preview.mp4"
+    }
+    </script>
     <style>
         .preview { padding-block: 32px 56px; text-align: center; }
         .preview-player { width: min(100%, 340px); margin: 24px auto 16px; }
-        .preview-player iframe { display: block; width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 10px; }
+        .preview-player video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border: 0; border-radius: 10px; }
         .preview-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; }
     </style>
 </head>
@@ -24,30 +36,16 @@
     <section class="container preview" aria-label="App preview and download">
         <div class="preview-actions">
             <a class="btn-primary" href="https://apps.apple.com/app/apple-store/id6763850066?pt=128311453&amp;ct=ballisticedge_website&amp;mt=8">Download Free on App Store</a>
-            <a class="btn-secondary" id="play-preview" href="https://www.youtube.com/watch?v=_4P-mrg7_BE">Play YouTube preview</a>
         </div>
-        <div class="preview-player" id="preview-player"></div>
+        <div class="preview-player">
+            <video controls playsinline preload="none" width="720" height="1280" poster="images/ballisticedge-iphone-preview.jpg" aria-label="BallisticEdge Pro iPhone preview">
+                <source src="media/ballisticedge-iphone-preview.mp4" type="video/mp4">
+                <a href="media/ballisticedge-iphone-preview.mp4">Open the preview video</a>
+            </video>
+        </div>
         <p><a href="https://www.youtube.com/shorts/_4P-mrg7_BE">Watch directly on YouTube</a></p>
     </section>
 </main>
 <footer><div class="container"><nav aria-label="Footer"><a href="/">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></div></footer>
-<script>
-    const play = document.querySelector('#play-preview');
-    const container = document.querySelector('#preview-player');
-    play.addEventListener('click', (event) => {
-        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-        event.preventDefault();
-        let player = container.querySelector('iframe');
-        if (!player) {
-            player = document.createElement('iframe');
-            player.title = 'BallisticEdge Pro iPhone preview on YouTube';
-            player.src = 'https://www.youtube-nocookie.com/embed/_4P-mrg7_BE?autoplay=1&playsinline=1';
-            player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-            player.allowFullscreen = true;
-            container.append(player);
-        }
-        player.focus();
-    });
-</script>
 </body>
 </html>

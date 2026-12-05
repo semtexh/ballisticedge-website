@@ -1,2 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ballisticedge.app/</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://ballisticedge.app/privacy.html</loc></url><url><loc>https://ballisticedge.app/support.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://ballisticedge.app/terms.html</loc></url><url><loc>https://ballisticedge.app/saved-profile.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://ballisticedge.app/preview.html</loc><lastmod>2026-12-05</lastmod></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"><url><loc>https://ballisticedge.app/</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://ballisticedge.app/privacy.html</loc></url><url><loc>https://ballisticedge.app/support.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://ballisticedge.app/terms.html</loc></url><url><loc>https://ballisticedge.app/saved-profile.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://ballisticedge.app/preview.html</loc><lastmod>2026-12-05</lastmod><video:video>
+  <video:thumbnail_loc>https://ballisticedge.app/images/ballisticedge-iphone-preview.jpg</video:thumbnail_loc>
+  <video:title>BallisticEdge Pro iPhone preview</video:title>
+  <video:description>A 14-second preview of the BallisticEdge Pro iPhone app.</video:description>
+  <video:content_loc>https://ballisticedge.app/media/ballisticedge-iphone-preview.mp4</video:content_loc>
+  <video:duration>14</video:duration>
+  <video:publication_date>2026-11-30</video:publication_date>
+</video:video></url></urlset>
