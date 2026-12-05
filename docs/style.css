@@ -648,3 +648,27 @@ footer p {
         margin: 8px 0;
     }
 }
+
+.site-languages {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    max-inline-size: 100%;
+}
+
+.site-languages summary {
+    cursor: pointer;
+}
+
+.site-languages ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding: 0;
+    margin: 8px 0 0;
+    list-style: none;
+}
+
+.site-languages li a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
