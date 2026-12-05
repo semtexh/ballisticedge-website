@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BallisticEdge Pro video preview for iPhone</title>
+    <meta name="description" content="Watch a short preview of BallisticEdge Pro for iPhone or open its App Store page.">
+    <link rel="canonical" href="https://ballisticedge.app/preview.html">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .preview { padding-block: 32px 56px; text-align: center; }
+        .preview-player { width: min(100%, 340px); margin: 24px auto 16px; }
+        .preview-player iframe { display: block; width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 10px; }
+        .preview-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; }
+    </style>
+</head>
+<body>
+<nav class="site-nav" aria-label="Main navigation">
+    <div class="container"><a class="brand" href="/">⚡ BallisticEdge</a><nav aria-label="Site links"><a href="/">Home</a><a href="support.html">Support</a></nav></div>
+</nav>
+<main>
+    <header><div class="container"><h1>BallisticEdge Pro preview</h1><p class="tagline">See the iPhone app in a short video.</p></div></header>
+    <section class="container preview" aria-label="App preview and download">
+        <div class="preview-actions">
+            <a class="btn-primary" href="https://apps.apple.com/app/apple-store/id6763850066?pt=128311453&amp;ct=ballisticedge_website&amp;mt=8">Download Free on App Store</a>
+            <a class="btn-secondary" id="play-preview" href="https://www.youtube.com/watch?v=_4P-mrg7_BE">Play YouTube preview</a>
+        </div>
+        <div class="preview-player" id="preview-player"></div>
+        <p><a href="https://www.youtube.com/shorts/_4P-mrg7_BE">Watch directly on YouTube</a></p>
+    </section>
+</main>
+<footer><div class="container"><nav aria-label="Footer"><a href="/">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></div></footer>
+<script>
+    const play = document.querySelector('#play-preview');
+    const container = document.querySelector('#preview-player');
+    play.addEventListener('click', (event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        let player = container.querySelector('iframe');
+        if (!player) {
+            player = document.createElement('iframe');
+            player.title = 'BallisticEdge Pro iPhone preview on YouTube';
+            player.src = 'https://www.youtube-nocookie.com/embed/_4P-mrg7_BE?autoplay=1&playsinline=1';
+            player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+            player.allowFullscreen = true;
+            container.append(player);
+        }
+        player.focus();
+    });
+</script>
+</body>
+</html>
