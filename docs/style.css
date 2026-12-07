@@ -74,6 +74,25 @@ header .subtitle {
 
 /* ─── Navigation ─── */
 
+.skip-link {
+    position: fixed;
+    top: -5rem;
+    inset-inline-start: 1rem;
+    z-index: 101;
+    padding: 0.5rem 1rem;
+    background: var(--bg);
+    color: var(--text-primary);
+}
+
+.skip-link:focus {
+    top: 1rem;
+    outline: 2px solid var(--accent-bright);
+}
+
+#support-content {
+    scroll-margin-top: 6rem;
+}
+
 .site-nav {
     background: rgba(10,10,15,0.95);
     backdrop-filter: blur(12px);
