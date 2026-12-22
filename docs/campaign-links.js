@@ -3,7 +3,7 @@
   'use strict';
   const origin = 'https://ballisticedge.app';
   const locales = ['tr', 'de', 'ar', 'es', 'fr', 'it', 'af'];
-  const routes = new Set(['/', '/index.html', '/saved-profile.html', '/preview.html',
+  const routes = new Set(['/', '/index.html', '/saved-profile.html', '/preview.html', '/press.html',
     ...locales.map(locale => `/${locale}.html`),
     ...locales.map(locale => `/saved-profile-${locale}.html`)]);
   const campaigns = new Set(['be_producthunt', 'be_youtube', 'be_instagram', 'be_linkedin',
