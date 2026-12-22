@@ -723,3 +723,8 @@ footer p {
     text-decoration: underline;
     text-underline-offset: 0.2em;
 }
+
+/* Localized download details */
+.download-details { max-width: 760px; margin: 0 auto 56px; }
+.download-details h2 { margin-bottom: 10px; font-size: 1.15rem; }
+.download-details > p { text-align: center; }
